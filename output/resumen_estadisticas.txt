@@ -1,0 +1,8 @@
+===== Resumen de Estadísticas =====
+Promedio longitud (positive): 93.71788913096103
+
+Tweets por sentimiento:
+Irrelevant: 12875
+Neutral: 18108
+Negative: 22358
+Positive: 20655
